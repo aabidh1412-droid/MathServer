@@ -1,5 +1,5 @@
-# Ex.05 Design a Website for Server Side Processing
-## Date:
+# Ex.03 Design a Website for Server Side Processing
+## Date:29/11/2026
 
 ## AIM:
  To design a website to calculate the power of a lamp filament in an incandescent bulb in the server side. 
@@ -32,12 +32,43 @@ Create a HTML file to implement form based input and output.
 Publish the website in the given URL.
 
 ## PROGRAM :
+```
+views.py:
+def surfacearea(request):
+    context = {}
+    context['area'] = "0"
+    context['r'] = "0"
+    context['h'] = "0"
+    
+    if request.method == 'POST':
+        print("POST method is used")
+        
+        print('request.POST:', request.POST)
+        
+        r = request.POST.get('radius', '0') 
+        h = request.POST.get('height', '0') 
+        print('radius =', r)
+        print('height =', h)
+        
+        area = 2 * 3.14 * int(r) * int(h) + 2*3.14*int(r)*int(r)
+        context['area'] = area
+        context['r'] = r
+        context['h'] = h
+        print('Area =', area)
+    
+    return render(request, 'mathapp/math.html', context)
 
+    urls.py:
+    from mathapp import views
+urlpatterns = [
+    path('admin/', admin.site.urls),
+    path('areaofsurface/',views.surfacearea,name="areaofsurface"),
+    path('',views.surfacearea,name="areaofsurfaceroot")
+]
 
-## SERVER SIDE PROCESSING:
-
-
-## HOMEPAGE:
+```
+![
+](<Screenshot 2026-11-28 200626.png>)
 
 
 ## RESULT:
