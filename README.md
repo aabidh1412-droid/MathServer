@@ -129,6 +129,10 @@ urlpatterns = [
 ]
 
 ```
+##SERVER SIDE PROCESSING:
+<img width="1057" height="507" alt="AA" src="https://github.com/user-attachments/assets/3d9ecd6e-c406-47fb-a32f-06f05e14ca79" />
+
+##HOMEPAGE:
 ![
 ](<Screenshot 2026-11-28 200626.png>)
 
