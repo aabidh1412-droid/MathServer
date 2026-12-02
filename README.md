@@ -130,11 +130,11 @@ urlpatterns = [
 
 ```
 ##SERVER SIDE PROCESSING:
-<img width="1057" height="507" alt="AA" src="https://github.com/user-attachments/assets/3d9ecd6e-c406-47fb-a32f-06f05e14ca79" />
+<img width="942" height="275" alt="BB" src="https://github.com/user-attachments/assets/ad25d5f0-e4aa-48ee-b7d2-7ab26d796158" />
+
 
 ##HOMEPAGE:
-![
-](<Screenshot 2026-11-28 200626.png>)
+<img width="1057" height="507" alt="AA" src="https://github.com/user-attachments/assets/174b7100-f754-400e-b62c-2744a2566212" />
 
 
 ## RESULT:
